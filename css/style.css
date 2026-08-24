@@ -69,6 +69,27 @@ img, svg { display: block; }
 .dots-left  { top: 22%; left: 1%; }
 .dots-right { top: 6%; right: 2%; }
 
+/* ============ WARNING BANNER ============ */
+.warning-banner {
+  background: #0d0f12;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 8px 16px;
+  text-align: center;
+}
+
+.warning-banner p {
+  font-size: 0.68rem;
+  color: #d8d8d8;
+  line-height: 1.5;
+}
+
+.warning-banner a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.warning-banner a:hover { color: var(--gold); }
+
 /* ============ HEADER ============ */
 .site-header {
   display: flex;
